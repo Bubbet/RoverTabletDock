@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetadata xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <Name>RoverTabletDock</Name>
+    <Author>Bubbet</Author>
+    <Version>1.0.0</Version>
+    <Description>
+        This is a Plugin Mod.
+        It requires Bepinex to be installed with the StationeersLaunchPad plugin.
+        See: https://github.com/StationeersLaunchPad/StationeersLaunchPad
+
+        Adds a crude tablet slot on-top of the speedometer on the rover.
+    </Description>
+    <ChangeLog />
+    <Tags>
+        <Tag>StationeersLaunchPad</Tag>
+    </Tags>
+    <Dependencies />
+    <LoadBefore />
+    <LoadAfter />
+    <InGameDescription><![CDATA[<size="30"><color=#ffa500> RoverTabletDock </color></size>
+This is a Plugin Mod. 
+It requires Bepinex to be installed with the StationeersLaunchPad plugin.
+See: https://github.com/StationeersLaunchPad/StationeersLaunchPad 
+]]></InGameDescription>
+</ModMetadata>
